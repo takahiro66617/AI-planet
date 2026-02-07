@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="12.75" height="12.75" viewBox="0 0 12.75 12.75">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #0c2f9e;
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <path id="c-btn_icon_close.svg" class="cls-1" d="M13.364,11.95L11.95,13.364,7,8.414l-4.95,4.95L0.636,11.95,5.586,7,0.636,2.05,2.05,0.636,7,5.586l4.95-4.95L13.364,2.05,8.414,7Z" transform="translate(-0.625 -0.625)"/>
+</svg>

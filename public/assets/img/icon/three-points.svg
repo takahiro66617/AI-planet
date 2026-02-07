@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="23" height="3" viewBox="0 0 23 3">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #0d2125;
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <path id="c-pager_icon_dot.svg" class="cls-1" d="M786.5,2352a1.5,1.5,0,1,1-1.5,1.5A1.5,1.5,0,0,1,786.5,2352Zm10,0a1.5,1.5,0,1,1-1.5,1.5A1.5,1.5,0,0,1,796.5,2352Zm10,0a1.5,1.5,0,1,1-1.5,1.5A1.5,1.5,0,0,1,806.5,2352Z" transform="translate(-785 -2352)"/>
+</svg>

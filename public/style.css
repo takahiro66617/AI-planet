@@ -1230,7 +1230,7 @@ html.has-scroll-dragging {
   position: relative;
   width: 19px;
   height: 19px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/layout/l-modal__close.svg");
+  background-image: url("/assets/img/layout/l-modal__close.svg");
   background-repeat: no-repeat;
   background-position: left top;
   background-size: contain;
@@ -5789,7 +5789,7 @@ html.has-scroll-dragging {
   top: 0;
   width: 100%;
   height: 100%;
-  background-image: url("https://www.opexpark.co.jp/assets/img/layout/l-modal__close.svg");
+  background-image: url("/assets/img/layout/l-modal__close.svg");
   background-repeat: no-repeat;
   background-position: left top;
   background-size: contain;
@@ -6831,7 +6831,7 @@ picture.js-fitimg-parent {
   top: 20px;
   width: 10px;
   height: 38px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/modules/p-heading/--ico.png");
+  background-image: url("/assets/img/modules/p-heading/--ico.png");
   background-repeat: no-repeat;
   background-position: left top;
   background-size: contain;
@@ -6888,7 +6888,7 @@ picture.js-fitimg-parent {
 }
 
 .p-heading--white .p-heading__main:before {
-  background-image: url("https://www.opexpark.co.jp/assets/img/modules/p-heading/--ico--white.svg");
+  background-image: url("/assets/img/modules/p-heading/--ico--white.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
@@ -7842,7 +7842,7 @@ a.p-icon, button.p-icon {
   margin-top: -6px;
   width: 12px;
   height: 12px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/blank.svg");
+  background-image: url("/assets/img/icon/blank.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
@@ -8148,19 +8148,19 @@ body.pjax .p-scrolldown--cr .p-scrolldown__slider:after {
 }
 
 .p-dtIconList__item--record:before {
-  background-image: url("https://www.opexpark.co.jp/assets/img/modules/p-dtIconList/__item--record.svg");
+  background-image: url("/assets/img/modules/p-dtIconList/__item--record.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-dtIconList__item--save:before {
-  background-image: url("https://www.opexpark.co.jp/assets/img/modules/p-dtIconList/__item--save.svg");
+  background-image: url("/assets/img/modules/p-dtIconList/__item--save.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-dtIconList__item--analysis:before {
-  background-image: url("https://www.opexpark.co.jp/assets/img/modules/p-dtIconList/__item--analysis.svg");
+  background-image: url("/assets/img/modules/p-dtIconList/__item--analysis.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
@@ -8236,7 +8236,7 @@ body.pjax .p-scrolldown--cr .p-scrolldown__slider:after {
   top: 0;
   width: 100%;
   height: 100%;
-  background-image: url("https://www.opexpark.co.jp/assets/img/modules/p-loadingLogo/before@2x.png");
+  background-image: url("/assets/img/modules/p-loadingLogo/before@2x.png");
   background-repeat: no-repeat;
   background-position: left top;
   background-size: contain;
@@ -8581,7 +8581,7 @@ body, html, .js-all {
 
 .p-loadingCircle__icon:after {
   z-index: 2;
-  background-image: url("https://www.opexpark.co.jp/assets/img/modules/p-loadingCircle/__icon@after@pc.svg");
+  background-image: url("/assets/img/modules/p-loadingCircle/__icon@after@pc.svg");
   background-repeat: no-repeat;
   background-position: left top;
   background-size: 30px 30px;
@@ -8644,7 +8644,7 @@ body, html, .js-all {
     height: 35px;
   }
   .p-loadingCircle__icon:after {
-    background-image: url("https://www.opexpark.co.jp/assets/img/modules/p-loadingCircle/__icon@after@sp.svg");
+    background-image: url("/assets/img/modules/p-loadingCircle/__icon@after@sp.svg");
     background-repeat: no-repeat;
     background-position: left top;
     background-size: 17.5px 17.5px;
@@ -8693,7 +8693,7 @@ body, html, .js-all {
   display: inline-block;
   width: 23px;
   height: 16px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw.svg");
+  background-image: url("/assets/img/icon/arw.svg");
   background-repeat: no-repeat;
   background-position: left top;
   background-size: contain;
@@ -8709,7 +8709,7 @@ body, html, .js-all {
   display: inline-block;
   width: 23px;
   height: 16px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw.svg");
+  background-image: url("/assets/img/icon/arw.svg");
   background-repeat: no-repeat;
   background-position: left top;
   background-size: contain;
@@ -8804,7 +8804,7 @@ body, html, .js-all {
 .p-numCard__icon--comment {
   width: 67px;
   height: 66px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/modules/p-numCard/__icon--comment.svg");
+  background-image: url("/assets/img/modules/p-numCard/__icon--comment.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
@@ -8812,7 +8812,7 @@ body, html, .js-all {
 .p-numCard__icon--switch {
   width: 68px;
   height: 67px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/modules/p-numCard/__icon--switch.svg");
+  background-image: url("/assets/img/modules/p-numCard/__icon--switch.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
@@ -8820,7 +8820,7 @@ body, html, .js-all {
 .p-numCard__icon--visualization {
   width: 67px;
   height: 67px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/modules/p-numCard/__icon--visualization.svg");
+  background-image: url("/assets/img/modules/p-numCard/__icon--visualization.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
@@ -8828,7 +8828,7 @@ body, html, .js-all {
 .p-numCard__icon--search {
   width: 67px;
   height: 67px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/modules/p-numCard/__icon--search.svg");
+  background-image: url("/assets/img/modules/p-numCard/__icon--search.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
@@ -8862,7 +8862,7 @@ body, html, .js-all {
   bottom: 18px;
   width: 16px;
   height: 16px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/plus.svg");
+  background-image: url("/assets/img/icon/plus.svg");
   background-repeat: no-repeat;
   background-position: left top;
   background-size: contain;
@@ -9052,7 +9052,7 @@ body, html, .js-all {
 .p-numModal__close:after {
   width: 14px;
   height: 14px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/close.svg");
+  background-image: url("/assets/img/icon/close.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
@@ -9332,7 +9332,7 @@ body, html, .js-all {
   top: -3px;
   width: 14px;
   height: 14px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/blank.svg");
+  background-image: url("/assets/img/icon/blank.svg");
   background-repeat: no-repeat;
   background-position: left top;
   background-size: contain;
@@ -9529,14 +9529,14 @@ body, html, .js-all {
 }
 
 .p-headerNav__global a[target="_blank"]:before, .p-headerNav__global button[target="_blank"]:before {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin.svg");
+  background-image: url("/assets/img/icon/arw-thin.svg");
   background-repeat: no-repeat;
   background-position: left top;
   opacity: 1;
 }
 
 .p-headerNav__global a[target="_blank"]:after, .p-headerNav__global button[target="_blank"]:after {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin--blue3.svg");
+  background-image: url("/assets/img/icon/arw-thin--blue3.svg");
   background-repeat: no-repeat;
   background-position: left top;
   opacity: 0;
@@ -9616,14 +9616,14 @@ body, html, .js-all {
 }
 
 .p-headerNav__pulldown__select a:before {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin.svg");
+  background-image: url("/assets/img/icon/arw-thin.svg");
   background-repeat: no-repeat;
   background-position: left top;
   opacity: 1;
 }
 
 .p-headerNav__pulldown__select a:after {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin--blue3.svg");
+  background-image: url("/assets/img/icon/arw-thin--blue3.svg");
   background-repeat: no-repeat;
   background-position: left top;
   opacity: 0;
@@ -9978,14 +9978,14 @@ body, html, .js-all {
 }
 
 .p-footerNav__label--lv1 a:not(.p-footerNav__global__blank):before {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin--grey.svg");
+  background-image: url("/assets/img/icon/arw-thin--grey.svg");
   background-repeat: no-repeat;
   background-position: left top;
   opacity: 1;
 }
 
 .p-footerNav__label--lv1 a:not(.p-footerNav__global__blank):after {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin--blue3.svg");
+  background-image: url("/assets/img/icon/arw-thin--blue3.svg");
   background-repeat: no-repeat;
   background-position: left top;
   opacity: 0;
@@ -10013,14 +10013,14 @@ body, html, .js-all {
 }
 
 .p-footerNav__label--lv2 a:before {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin--grey.svg");
+  background-image: url("/assets/img/icon/arw-thin--grey.svg");
   background-repeat: no-repeat;
   background-position: left top;
   opacity: 1;
 }
 
 .p-footerNav__label--lv2 a:after {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin--blue3.svg");
+  background-image: url("/assets/img/icon/arw-thin--blue3.svg");
   background-repeat: no-repeat;
   background-position: left top;
   opacity: 0;
@@ -10093,14 +10093,14 @@ body, html, .js-all {
 }
 
 .p-footerNav__global__blank:before {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin--grey.svg");
+  background-image: url("/assets/img/icon/arw-thin--grey.svg");
   background-repeat: no-repeat;
   background-position: left top;
   opacity: 1;
 }
 
 .p-footerNav__global__blank:after {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin--blue3.svg");
+  background-image: url("/assets/img/icon/arw-thin--blue3.svg");
   background-repeat: no-repeat;
   background-position: left top;
   opacity: 0;
@@ -10383,7 +10383,7 @@ body, html, .js-all {
   display: block;
   width: 15px;
   height: 7px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin.svg");
+  background-image: url("/assets/img/icon/arw-thin.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
@@ -10421,7 +10421,7 @@ body, html, .js-all {
 }
 
 .p-roundButton--black .p-roundButton__arw:after {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin--white.svg");
+  background-image: url("/assets/img/icon/arw-thin--white.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
@@ -10461,7 +10461,7 @@ body, html, .js-all {
     text-decoration: none;
   }
   .p-roundButton:hover .p-roundButton__arw:after {
-    background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin--blue3.svg");
+    background-image: url("/assets/img/icon/arw-thin--blue3.svg");
     background-repeat: no-repeat;
     background-position: left top;
   }
@@ -11074,7 +11074,7 @@ _::-webkit-full-page-media, _:future, :root .p-roundButton rect {
   position: relative;
   width: 33px;
   height: 9px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin-long.svg");
+  background-image: url("/assets/img/icon/arw-thin-long.svg");
   background-repeat: no-repeat;
   background-position: left top;
   background-size: contain;
@@ -11096,7 +11096,7 @@ _::-webkit-full-page-media, _:future, :root .p-roundButton rect {
 .p-svgArw--small:after {
   width: 15px;
   height: 7px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin.svg");
+  background-image: url("/assets/img/icon/arw-thin.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
@@ -11190,12 +11190,12 @@ _::-webkit-full-page-media, _:future, :root .p-roundButton rect {
     stroke-dashoffset: 0px;
   }
   a:hover .p-svgArw--hover-white-arw:after {
-    background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin-long--white.svg");
+    background-image: url("/assets/img/icon/arw-thin-long--white.svg");
     background-repeat: no-repeat;
     background-position: left top;
   }
   a:hover .p-svgArw--small.p-svgArw--hover-white-arw:after {
-    background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin--white.svg");
+    background-image: url("/assets/img/icon/arw-thin--white.svg");
     background-repeat: no-repeat;
     background-position: left top;
   }
@@ -11223,7 +11223,7 @@ _::-webkit-full-page-media, _:future, :root .p-roundButton rect {
 
 .p-earth:before {
   z-index: 2;
-  background-image: url("https://www.opexpark.co.jp/assets/img/modules/p-earth/after@2x.png");
+  background-image: url("/assets/img/modules/p-earth/after@2x.png");
   background-repeat: no-repeat;
   background-position: left top;
   -webkit-animation: earth_circle_loop_anim 10s linear infinite;
@@ -11250,7 +11250,7 @@ _::-webkit-full-page-media, _:future, :root .p-roundButton rect {
 
 .p-earth:after {
   z-index: 1;
-  background-image: url("https://www.opexpark.co.jp/assets/img/modules/p-earth/before@2x.png");
+  background-image: url("/assets/img/modules/p-earth/before@2x.png");
   background-repeat: no-repeat;
   background-position: left top;
   transform: rotate(0.0001deg) scale(0.982);
@@ -11261,13 +11261,13 @@ _::-webkit-full-page-media, _:future, :root .p-roundButton rect {
 }
 
 .p-earth__center:before {
-  background-image: url("https://www.opexpark.co.jp/assets/img/modules/p-earth/before@2x.png");
+  background-image: url("/assets/img/modules/p-earth/before@2x.png");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-earth__center:after {
-  background-image: url("https://www.opexpark.co.jp/assets/img/modules/p-earth/before@2x.png");
+  background-image: url("/assets/img/modules/p-earth/before@2x.png");
   background-repeat: no-repeat;
   background-position: left top;
 }
@@ -11407,25 +11407,25 @@ _::-webkit-full-page-media, _:future, :root .p-roundButton rect {
 }
 
 .p-earth--large .p-earth:before {
-  background-image: url("https://www.opexpark.co.jp/assets/img/modules/p-earth/--large@after@2x.png");
+  background-image: url("/assets/img/modules/p-earth/--large@after@2x.png");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-earth--large .p-earth:after {
-  background-image: url("https://www.opexpark.co.jp/assets/img/modules/p-earth/--large@before@2x.png");
+  background-image: url("/assets/img/modules/p-earth/--large@before@2x.png");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-earth--large .p-earth__center:before {
-  background-image: url("https://www.opexpark.co.jp/assets/img/modules/p-earth/--large@before@2x.png");
+  background-image: url("/assets/img/modules/p-earth/--large@before@2x.png");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-earth--large .p-earth__center:after {
-  background-image: url("https://www.opexpark.co.jp/assets/img/modules/p-earth/--large@before@2x.png");
+  background-image: url("/assets/img/modules/p-earth/--large@before@2x.png");
   background-repeat: no-repeat;
   background-position: left top;
 }
@@ -11469,7 +11469,7 @@ _::-webkit-full-page-media, _:future, :root .p-roundButton rect {
     top: 0;
     width: 100%;
     height: 100%;
-    background-image: url("https://www.opexpark.co.jp/assets/img/modules/p-lineHoverImg/before@2x.png");
+    background-image: url("/assets/img/modules/p-lineHoverImg/before@2x.png");
     background-repeat: no-repeat;
     background-position: left top;
     background-size: cover;
@@ -11605,55 +11605,55 @@ _::-webkit-full-page-media, _:future, :root .p-roundButton rect {
 }
 
 .p-features__list__icon[data-icon="Summarize"] {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/features/Summarize.svg");
+  background-image: url("/assets/img/icon/features/Summarize.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-features__list__icon[data-icon="Share"] {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/features/Share.svg");
+  background-image: url("/assets/img/icon/features/Share.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-features__list__icon[data-icon="Visualization"] {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/features/Visualization.svg");
+  background-image: url("/assets/img/icon/features/Visualization.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-features__list__icon[data-icon="Unedited"] {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/features/Unedited.svg");
+  background-image: url("/assets/img/icon/features/Unedited.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-features__list__icon[data-icon="Judgement"] {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/features/Judgement.svg");
+  background-image: url("/assets/img/icon/features/Judgement.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-features__list__icon[data-icon="Discussion"] {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/features/Discussion.svg");
+  background-image: url("/assets/img/icon/features/Discussion.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-features__list__icon[data-icon="Multi-screen<br>recording"] {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/features/MultiScreenRecord.svg");
+  background-image: url("/assets/img/icon/features/MultiScreenRecord.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-features__list__icon[data-icon="Simple editting"] {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/features/SimpleEditting.svg");
+  background-image: url("/assets/img/icon/features/SimpleEditting.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-features__list__icon[data-icon="Make your own<br>digital textbook"] {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/features/DigitalTextbook.svg");
+  background-image: url("/assets/img/icon/features/DigitalTextbook.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
@@ -11739,7 +11739,7 @@ _::-webkit-full-page-media, _:future, :root .p-roundButton rect {
     background-size: contain;
   }
   .p-features__list__icon[data-icon="Summarize"] {
-    background-image: url("https://www.opexpark.co.jp/assets/img/icon/features/Summarize.svg");
+    background-image: url("/assets/img/icon/features/Summarize.svg");
     background-repeat: no-repeat;
     background-position: left top;
   }
@@ -11836,7 +11836,7 @@ _::-webkit-full-page-media, _:future, :root .p-roundButton rect {
   display: inline-block;
   width: 0.8125vw;
   height: 0.5625vw;
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-tryangle--blue3.svg");
+  background-image: url("/assets/img/icon/arw-tryangle--blue3.svg");
   background-repeat: no-repeat;
   background-position: left top;
   background-size: contain;
@@ -12587,14 +12587,14 @@ _::-webkit-full-page-media, _:future, :root .p-roundButton rect {
 }
 
 .p-googlemap:before {
-  background-image: url("https://www.opexpark.co.jp/assets/img/modules/p-googlemap/after@2x.png");
+  background-image: url("/assets/img/modules/p-googlemap/after@2x.png");
   background-repeat: no-repeat;
   background-position: left top;
   opacity: 1;
 }
 
 .p-googlemap:after {
-  background-image: url("https://www.opexpark.co.jp/assets/img/modules/p-googlemap/after@hover@2x.png");
+  background-image: url("/assets/img/modules/p-googlemap/after@hover@2x.png");
   background-repeat: no-repeat;
   background-position: left top;
   opacity: 0;
@@ -12838,7 +12838,7 @@ _::-webkit-full-page-media, _:future, :root .p-roundButton rect {
 .p-effortVis--type-rings .p-effortVis__mark:before {
   width: 353px;
   height: 320px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/modules/p-effortVis/--type-rings@2x.png");
+  background-image: url("/assets/img/modules/p-effortVis/--type-rings@2x.png");
   background-repeat: no-repeat;
   background-position: left top;
   transform: rotate(0.0001deg) scale(5) rotateY(180deg) rotateZ(360deg);
@@ -12851,7 +12851,7 @@ _::-webkit-full-page-media, _:future, :root .p-roundButton rect {
 .p-effortVis--type-arw .p-effortVis__mark:before {
   width: 202px;
   height: 371px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/modules/p-effortVis/--type-arw@2x.png");
+  background-image: url("/assets/img/modules/p-effortVis/--type-arw@2x.png");
   background-repeat: no-repeat;
   background-position: left top;
   transform: rotate(0.0001deg) scale(5) translateX(-100%);
@@ -12968,13 +12968,13 @@ _::-webkit-full-page-media, _:future, :root .p-roundButton rect {
 }
 
 .p-pager__prev span:before, .p-pager__next span:before {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin-long.svg");
+  background-image: url("/assets/img/icon/arw-thin-long.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-pager__prev span:after, .p-pager__next span:after {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin-long--blue3.svg");
+  background-image: url("/assets/img/icon/arw-thin-long--blue3.svg");
   background-repeat: no-repeat;
   background-position: left top;
   opacity: 0;
@@ -13043,7 +13043,7 @@ _::-webkit-full-page-media, _:future, :root .p-roundButton rect {
   top: 18px;
   width: 23px;
   height: 3px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/three-points.svg");
+  background-image: url("/assets/img/icon/three-points.svg");
   background-repeat: no-repeat;
   background-position: left top;
   background-size: contain;
@@ -13236,7 +13236,7 @@ _::-webkit-full-page-media, _:future, :root .p-roundButton rect {
   display: inline-block;
   width: 0.8125vw;
   height: 0.5625vw;
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-tryangle--blue3.svg");
+  background-image: url("/assets/img/icon/arw-tryangle--blue3.svg");
   background-repeat: no-repeat;
   background-position: left top;
   background-size: contain;
@@ -13472,13 +13472,13 @@ _::-webkit-full-page-media, _:future, :root .p-roundButton rect {
 }
 
 .p-articleBody a:before {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin.svg");
+  background-image: url("/assets/img/icon/arw-thin.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-articleBody a:after {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin--blue3.svg");
+  background-image: url("/assets/img/icon/arw-thin--blue3.svg");
   background-repeat: no-repeat;
   background-position: left top;
   opacity: 0;
@@ -14010,7 +14010,7 @@ _::-webkit-full-page-media, _:future, :root .p-roundButton rect {
   display: block;
   width: 12px;
   height: 15px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/play--white.svg");
+  background-image: url("/assets/img/icon/play--white.svg");
   background-repeat: no-repeat;
   background-position: left top;
   background-size: contain;
@@ -14144,67 +14144,67 @@ _::-webkit-full-page-media, _:future, :root .p-roundButton rect {
 }
 
 .p-numRows__content__icon--Summarize {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/features/Summarize.svg");
+  background-image: url("/assets/img/icon/features/Summarize.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-numRows__content__icon--Share {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/features/Share.svg");
+  background-image: url("/assets/img/icon/features/Share.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-numRows__content__icon--Visualization {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/features/Visualization.svg");
+  background-image: url("/assets/img/icon/features/Visualization.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-numRows__content__icon--Video {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/features/Video.svg");
+  background-image: url("/assets/img/icon/features/Video.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-numRows__content__icon--Judgement {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/features/Judgement.svg");
+  background-image: url("/assets/img/icon/features/Judgement.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-numRows__content__icon--Discussion {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/features/Discussion.svg");
+  background-image: url("/assets/img/icon/features/Discussion.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-numRows__content__icon--Difference {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/features/Difference.svg");
+  background-image: url("/assets/img/icon/features/Difference.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-numRows__content__icon--Search {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/features/Search.svg");
+  background-image: url("/assets/img/icon/features/Search.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-numRows__content__icon--MultiScreenRecord {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/features/MultiScreenRecord.svg");
+  background-image: url("/assets/img/icon/features/MultiScreenRecord.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-numRows__content__icon--SimpleEditting {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/features/SimpleEditting.svg");
+  background-image: url("/assets/img/icon/features/SimpleEditting.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .p-numRows__content__icon--DigitalTextbook {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/features/DigitalTextbook.svg");
+  background-image: url("/assets/img/icon/features/DigitalTextbook.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
@@ -14345,7 +14345,7 @@ _::-webkit-full-page-media, _:future, :root .p-roundButton rect {
   margin-top: -8px;
   width: 58px;
   height: 16px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin-long.svg");
+  background-image: url("/assets/img/icon/arw-thin-long.svg");
   background-repeat: no-repeat;
   background-position: left top;
   background-size: contain;
@@ -15758,7 +15758,7 @@ _::-webkit-full-page-media, _:future, :root .p-roundButton rect {
   margin-top: -4px;
   width: 15px;
   height: 15px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin.svg");
+  background-image: url("/assets/img/icon/arw-thin.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
@@ -15785,7 +15785,7 @@ _::-webkit-full-page-media, _:future, :root .p-roundButton rect {
     transform: rotate(0.0001deg) scale(1.2);
   }
   .p-topFvLinks__button:hover .p-topFvLinks__button__arw:after {
-    background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin--blue3.svg");
+    background-image: url("/assets/img/icon/arw-thin--blue3.svg");
     background-repeat: no-repeat;
     background-position: left top;
   }
@@ -15991,7 +15991,7 @@ _::-webkit-full-page-media, _:future, :root .p-roundButton rect {
   display: block;
   width: 15px;
   height: 8px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin.svg");
+  background-image: url("/assets/img/icon/arw-thin.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
@@ -16005,7 +16005,7 @@ _::-webkit-full-page-media, _:future, :root .p-roundButton rect {
     text-decoration: underline;
   }
   .p-newsTicker__prev:hover:before, .p-newsTicker__next:hover:before {
-    background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin--blue3.svg");
+    background-image: url("/assets/img/icon/arw-thin--blue3.svg");
     background-repeat: no-repeat;
     background-position: left top;
   }
@@ -16577,13 +16577,13 @@ body.loaded .p-newsTicker {
 }
 
 .t-product_opedrive .p-note__link .icon:before {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin.svg");
+  background-image: url("/assets/img/icon/arw-thin.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
 
 .t-product_opedrive .p-note__link .icon:after {
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw-thin--blue3.svg");
+  background-image: url("/assets/img/icon/arw-thin--blue3.svg");
   background-repeat: no-repeat;
   background-position: left top;
   opacity: 0;
@@ -16755,7 +16755,7 @@ body.loaded .p-newsTicker {
 .p-lpHeader__nav__icon--howto:after {
   width: 22px;
   height: 25px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/pages/product_lp/p-lpHeader__nav__icon--howto.svg");
+  background-image: url("/assets/img/pages/product_lp/p-lpHeader__nav__icon--howto.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
@@ -16763,7 +16763,7 @@ body.loaded .p-newsTicker {
 .p-lpHeader__nav__icon--signup:after {
   width: 23px;
   height: 27px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/pages/product_lp/p-lpHeader__nav__icon--signup.svg");
+  background-image: url("/assets/img/pages/product_lp/p-lpHeader__nav__icon--signup.svg");
   background-repeat: no-repeat;
   background-position: left top;
 }
@@ -16851,7 +16851,7 @@ body.loaded .p-newsTicker {
   .p-lpHeader__nav__icon--signup:after {
     width: 18px;
     height: 20px;
-    background-image: url("https://www.opexpark.co.jp/assets/img/pages/product_lp/p-lpHeader__nav__icon--signup--sp.svg");
+    background-image: url("/assets/img/pages/product_lp/p-lpHeader__nav__icon--signup--sp.svg");
     background-repeat: no-repeat;
     background-position: left top;
   }
@@ -16945,7 +16945,7 @@ body.loaded .p-newsTicker {
   position: relative;
   width: 100%;
   height: 690px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/pages/product_lp/p-lpKeyVisual@2x.jpg");
+  background-image: url("/assets/img/pages/product_lp/p-lpKeyVisual@2x.jpg");
   background-repeat: no-repeat;
   background-position: center center;
   background-size: cover;
@@ -16978,19 +16978,19 @@ body.loaded .p-newsTicker {
 }
 
 .p-lpKeyVisual__bg li:nth-child(1) {
-  background-image: url("https://www.opexpark.co.jp/assets/img/pages/product_lp/p-lpKeyVisual__bg--01.png");
+  background-image: url("/assets/img/pages/product_lp/p-lpKeyVisual__bg--01.png");
   background-repeat: no-repeat;
   background-position: center center;
 }
 
 .p-lpKeyVisual__bg li:nth-child(2) {
-  background-image: url("https://www.opexpark.co.jp/assets/img/pages/product_lp/p-lpKeyVisual__bg--02.png");
+  background-image: url("/assets/img/pages/product_lp/p-lpKeyVisual__bg--02.png");
   background-repeat: no-repeat;
   background-position: center center;
 }
 
 .p-lpKeyVisual__bg li:nth-child(3) {
-  background-image: url("https://www.opexpark.co.jp/assets/img/pages/product_lp/p-lpKeyVisual__bg--03.png");
+  background-image: url("/assets/img/pages/product_lp/p-lpKeyVisual__bg--03.png");
   background-repeat: no-repeat;
   background-position: center center;
 }
@@ -17126,7 +17126,7 @@ body.loaded .p-newsTicker {
   position: relative;
   width: 100%;
   height: auto;
-  background-image: url("https://www.opexpark.co.jp/assets/img/pages/product_lp/p-opelinkFigure@2x.jpg");
+  background-image: url("/assets/img/pages/product_lp/p-opelinkFigure@2x.jpg");
   background-repeat: no-repeat;
   background-position: left top;
   background-size: contain;
@@ -17301,7 +17301,7 @@ body.loaded .p-newsTicker {
   z-index: 1;
   position: relative;
   padding-top: 91.0112359551%;
-  background-image: url("https://www.opexpark.co.jp/assets/img/pages/product_lp/p-registerButton@2x--pc.jpg");
+  background-image: url("/assets/img/pages/product_lp/p-registerButton@2x--pc.jpg");
   background-repeat: no-repeat;
   background-position: left top;
   background-size: cover;
@@ -17378,7 +17378,7 @@ body.loaded .p-newsTicker {
   top: -3px;
   width: 22px;
   height: 15px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/icon/arw--white.svg");
+  background-image: url("/assets/img/icon/arw--white.svg");
   background-repeat: no-repeat;
   background-position: left top;
   background-size: contain;
@@ -17410,7 +17410,7 @@ body.loaded .p-newsTicker {
 @media (max-width: 59.99em) {
   .p-registerButton:before {
     padding-top: 118.599033816%;
-    background-image: url("https://www.opexpark.co.jp/assets/img/pages/product_lp/p-registerButton@2x--sp.jpg");
+    background-image: url("/assets/img/pages/product_lp/p-registerButton@2x--sp.jpg");
     background-repeat: no-repeat;
     background-position: left top;
   }
@@ -17695,7 +17695,7 @@ body.loaded .p-newsTicker {
   bottom: -1px;
   width: 100%;
   height: 60px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/pages/product_lp/t-product_lp__kv--pc.png");
+  background-image: url("/assets/img/pages/product_lp/t-product_lp__kv--pc.png");
   background-repeat: no-repeat;
   background-position: left top;
   background-size: 100% 100%;
@@ -17720,7 +17720,7 @@ body.loaded .p-newsTicker {
   top: -59px;
   width: 100%;
   height: 60px;
-  background-image: url("https://www.opexpark.co.jp/assets/img/pages/product_lp/t-product_lp__mask--pc.png");
+  background-image: url("/assets/img/pages/product_lp/t-product_lp__mask--pc.png");
   background-repeat: no-repeat;
   background-position: left top;
   background-size: 100% 100%;
@@ -17810,7 +17810,7 @@ body.loaded .p-newsTicker {
   }
   .t-product_lp__kv:after {
     height: 15px;
-    background-image: url("https://www.opexpark.co.jp/assets/img/pages/product_lp/t-product_lp__kv--sp.png");
+    background-image: url("/assets/img/pages/product_lp/t-product_lp__kv--sp.png");
     background-repeat: no-repeat;
     background-position: left top;
   }
@@ -17821,7 +17821,7 @@ body.loaded .p-newsTicker {
   .t-product_lp__mask:after {
     top: -14px;
     height: 15px;
-    background-image: url("https://www.opexpark.co.jp/assets/img/pages/product_lp/t-product_lp__mask--sp.png");
+    background-image: url("/assets/img/pages/product_lp/t-product_lp__mask--sp.png");
     background-repeat: no-repeat;
     background-position: left top;
   }
@@ -18189,19 +18189,3 @@ body.loaded .p-newsTicker {
   .t-specified_commercial-security .t-privacy-listWrap.-bulleted > li::before {
     content: "";
     position: absolute;
-    left: 38px;
-  }
-}
-
-/* Loading screen hidden FORCE */
-.l-loader, .js-loader, .l-loader__indi, .l-loader__pjax, .l-loader__load {
-  display: none !important;
-  visibility: hidden !important;
-  opacity: 0 !important;
-  z-index: -1 !important;
-  pointer-events: none !important;
-}
-body {
-  overflow: auto !important;
-  height: auto !important;
-}
