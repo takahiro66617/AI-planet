@@ -18189,3 +18189,185 @@ body.loaded .p-newsTicker {
   .t-specified_commercial-security .t-privacy-listWrap.-bulleted > li::before {
     content: "";
     position: absolute;
+    top: 14px;
+    left: 6px;
+    width: 3px;
+    height: 3px;
+    border-radius: 50%;
+    background-color: currentColor;
+  }
+}
+
+/* ============================================
+   Clone site overrides - ensure all content is visible
+   ============================================ */
+
+/* Make all scroll-triggered animations visible immediately */
+.js-smScrollFire[data-animation="fadeIn"],
+.js-smScrollFire[data-animation="fadeUp"],
+.js-smScrollFire[data-animation="zoomIn"],
+.js-smScrollFire[data-animation="flipIn"] {
+  opacity: 1 !important;
+  transform: none !important;
+  visibility: visible !important;
+}
+
+/* Make tilt text animations visible */
+.js-tilt .js-tilt__inner {
+  transform: none !important;
+  opacity: 1 !important;
+}
+
+/* Make text effects visible */
+.js-textEffect {
+  opacity: 1 !important;
+}
+
+.js-textEffect__char {
+  opacity: 1 !important;
+}
+
+/* Ensure the first news list filter is visible */
+.p-newsList--filter {
+  display: none;
+}
+.p-newsList--filter:first-child {
+  display: block;
+}
+.p-newsList--filter.is-active {
+  display: block;
+}
+
+/* Ensure the first slide is visible */
+.p-topFvVisual__slide > li:first-child .p-topFvVisual__slide__item {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Make the FV copy visible */
+.p-topFvVisual__copy {
+  opacity: 1 !important;
+}
+
+.p-topFvVisual__copy__fill {
+  opacity: 1 !important;
+}
+
+.p-topFvVisual__copy__stroke {
+  opacity: 1 !important;
+}
+
+/* Ensure article content is visible */
+.js-article {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.js-article__scroll {
+  opacity: 1 !important;
+}
+
+/* Show the line hover images */
+.p-lineHoverImg {
+  opacity: 1 !important;
+}
+
+/* Ensure header is visible */
+.l-header {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Make news ticker visible */
+.p-newsTicker__slide {
+  overflow: hidden;
+}
+
+.p-newsTicker__item {
+  display: flex !important;
+  align-items: center;
+}
+
+/* Enable pointer events on header elements */
+.l-header {
+  pointer-events: auto !important;
+}
+
+.l-header__logo {
+  pointer-events: auto !important;
+}
+
+.l-header__logo a {
+  pointer-events: auto !important;
+}
+
+/* Enable pointer events on FV links */
+.p-topFvLinks__inner {
+  pointer-events: auto !important;
+}
+
+.p-topFvLinks__cursor {
+  cursor: pointer !important;
+}
+
+/* FV Links block - show only the last (mission) block by default */
+.p-topFvLinks__block {
+  position: relative !important;
+  opacity: 1 !important;
+}
+
+/* FV slide - ensure slides stack properly */
+.p-topFvVisual__slide > li {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.p-topFvVisual__slide > li:first-child {
+  z-index: 1;
+}
+
+/* Slick slides - show without JS transform */
+.p-topFvVisual__slide .slick-slide:not(.slick-cloned) {
+  transform: none !important;
+}
+
+/* Ensure navigation pulldown works */
+.p-headerNav__pulldown__select {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.2s, visibility 0.2s;
+}
+
+.js-headerNav__pulldown.is-active .p-headerNav__pulldown__select,
+.js-headerNav__pulldown:hover .p-headerNav__pulldown__select {
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+}
+
+/* News category active state */
+.js-top__newsCategoryLink button.is-active .p-categoryLink__label {
+  color: #0048d8;
+  border-bottom: 2px solid #0048d8;
+}
+
+/* Ensure scrolldown button is visible */
+.p-scrolldown {
+  pointer-events: auto !important;
+  cursor: pointer !important;
+}
+
+/* FV area - ensure proper height */
+.t-top__fv {
+  position: relative;
+  min-height: 100vh;
+}
+
+/* Footer copyright year */
+.js-date {
+  display: inline;
+}

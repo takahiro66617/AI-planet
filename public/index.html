@@ -1317,6 +1317,177 @@
       <script nomodule src="https://cdnjs.cloudflare.com/ajax/libs/babel-polyfill/7.6.0/polyfill.min.js" crossorigin="anonymous"></script>
       <script nomodule src="https://polyfill.io/v3/polyfill.min.js?features=Object.assign%2CElement.prototype.append%2CNodeList.prototype.forEach%2CCustomEvent%2Csmoothscroll" crossorigin="anonymous"></script>
       <script src="/assets/js/bundle.js?v=1"></script>
+      <script>
+      // Clone site initialization - ensure proper display
+      document.addEventListener('DOMContentLoaded', function() {
+        // Force hide loading screen
+        document.querySelectorAll('.l-loader, .js-loader').forEach(function(el) {
+          el.style.display = 'none';
+        });
+        document.body.style.opacity = '1';
+        document.body.style.overflow = 'auto';
+        var jsAll = document.querySelector('.js-all');
+        if (jsAll) {
+          jsAll.style.opacity = '1';
+          jsAll.style.visibility = 'visible';
+        }
+
+        // Activate scroll-triggered animations
+        document.querySelectorAll('.js-smScrollFire').forEach(function(el) {
+          el.classList.add('is-active');
+        });
+
+        // Activate tilt animations
+        document.querySelectorAll('.js-tilt').forEach(function(el) {
+          el.classList.add('is-active');
+        });
+
+        // Activate text effects
+        document.querySelectorAll('.js-textEffect').forEach(function(el) {
+          el.classList.add('is-active');
+        });
+        document.querySelectorAll('.js-textEffect__char').forEach(function(el) {
+          el.classList.add('is-fadein');
+        });
+
+        // Show first slide in top FV
+        var firstSlide = document.querySelector('.js-topFvVisual__slide__item');
+        if (firstSlide) {
+          firstSlide.style.opacity = '1';
+          firstSlide.style.visibility = 'visible';
+        }
+
+        // News category filter
+        var categoryLinks = document.querySelectorAll('.js-top__newsCategoryLink button');
+        var newsLists = document.querySelectorAll('.js-top__newsLists .p-newsList--filter');
+        if (categoryLinks.length > 0 && newsLists.length > 0) {
+          // Show "all" list by default
+          newsLists[0].style.display = 'block';
+          categoryLinks[0].classList.add('is-active');
+
+          categoryLinks.forEach(function(btn) {
+            btn.addEventListener('click', function() {
+              var filter = this.getAttribute('data-filter');
+              categoryLinks.forEach(function(b) { b.classList.remove('is-active'); });
+              this.classList.add('is-active');
+              newsLists.forEach(function(list) {
+                if (list.getAttribute('data-filter') === filter) {
+                  list.style.display = 'block';
+                } else {
+                  list.style.display = 'none';
+                }
+              });
+            });
+          });
+        }
+
+        // Mobile hamburger menu
+        var navToggle = document.querySelector('.js-nav__toggle');
+        var nav = document.querySelector('.js-nav');
+        if (navToggle && nav) {
+          navToggle.addEventListener('click', function() {
+            nav.classList.toggle('is-active');
+            navToggle.classList.toggle('is-active');
+            document.body.classList.toggle('is-nav-open');
+          });
+          var navBg = document.querySelector('.js-nav__bg');
+          if (navBg) {
+            navBg.addEventListener('click', function() {
+              nav.classList.remove('is-active');
+              navToggle.classList.remove('is-active');
+              document.body.classList.remove('is-nav-open');
+            });
+          }
+        }
+
+        // Header pulldown menus
+        document.querySelectorAll('.js-headerNav__pulldown').forEach(function(pulldown) {
+          var label = pulldown.querySelector('.p-headerNav__pulldown__label');
+          if (label) {
+            label.addEventListener('click', function(e) {
+              e.stopPropagation();
+              pulldown.classList.toggle('is-active');
+            });
+          }
+        });
+
+        // Close pulldowns when clicking outside
+        document.addEventListener('click', function() {
+          document.querySelectorAll('.js-headerNav__pulldown.is-active').forEach(function(pd) {
+            pd.classList.remove('is-active');
+          });
+        });
+
+        // Page top button
+        var pagetop = document.querySelector('.js-anchor[data-anchor-y="0"]');
+        if (pagetop) {
+          pagetop.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+        }
+
+        // Scroll down button
+        var scrolldown = document.querySelector('.js-anchor[data-anchor-id="#mission"]');
+        if (scrolldown) {
+          scrolldown.addEventListener('click', function() {
+            var target = document.querySelector('#mission');
+            if (target) {
+              target.scrollIntoView({ behavior: 'smooth' });
+            }
+          });
+        }
+
+        // Copyright year
+        var dateEl = document.querySelector('.js-date[data-format="YYYY"]');
+        if (dateEl) {
+          dateEl.textContent = new Date().getFullYear();
+        }
+
+        // Header scroll behavior
+        var header = document.querySelector('.js-header');
+        var lastScrollY = 0;
+        if (header) {
+          window.addEventListener('scroll', function() {
+            var currentScrollY = window.scrollY;
+            if (currentScrollY > 100) {
+              header.classList.add('is-scroll');
+            } else {
+              header.classList.remove('is-scroll');
+            }
+            if (currentScrollY > lastScrollY && currentScrollY > 200) {
+              header.classList.add('is-hidden');
+            } else {
+              header.classList.remove('is-hidden');
+            }
+            lastScrollY = currentScrollY;
+          });
+        }
+
+        // FV slide show (cycle through slides)
+        var slides = document.querySelectorAll('.js-topFvVisual__slide__item');
+        if (slides.length > 1) {
+          var currentSlide = 0;
+          slides.forEach(function(slide, i) {
+            slide.style.position = 'absolute';
+            slide.style.top = '0';
+            slide.style.left = '0';
+            slide.style.width = '100%';
+            slide.style.opacity = i === 0 ? '1' : '0';
+            slide.style.transition = 'opacity 1s ease-in-out';
+          });
+          // Make parent relative
+          var slideParent = slides[0].parentElement;
+          if (slideParent) {
+            slideParent.style.position = 'relative';
+          }
+          setInterval(function() {
+            slides[currentSlide].style.opacity = '0';
+            currentSlide = (currentSlide + 1) % slides.length;
+            slides[currentSlide].style.opacity = '1';
+          }, 4000);
+        }
+      });
+      </script>
       </body>
 
       </html>
